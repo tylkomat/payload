@@ -31,7 +31,9 @@ export default buildConfigWithDefaults({
     Array.from({ length: 229 }).forEach(async (_, i) => {
       await payload.create({
         collection: 'markers',
-        data: {},
+        data: {
+          item: i + 1,
+        },
         req: transactionID
           ? {
               transactionID,

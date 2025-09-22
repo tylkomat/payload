@@ -119,6 +119,7 @@ export interface UserAuthOperations {
  */
 export interface Marker {
   id: string;
+  item: number;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -205,7 +206,9 @@ export interface PayloadMigration {
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "markers_select".
  */
-export interface MarkersSelect<T extends boolean = true> {}
+export interface MarkersSelect<T extends boolean = true> {
+  item?: T;
+}
 /**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users_select".
